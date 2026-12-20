@@ -13,7 +13,7 @@ the vendor modules from
 `build-info.txt` says exactly which build this is. What works is tracked in
 [redwood-7.3-devicetrees](https://github.com/Suvkernel/redwood-7.3-devicetrees#status).
 
-The 7.3 kernel is in testing. The stable kernel is
+The 7.3 kernel is in stable beta. The stable kernel is
 [device_xiaomi_redwood-kernel-6.18](https://github.com/Suvkernel/device_xiaomi_redwood-kernel-6.18).
 
 ## What's inside
