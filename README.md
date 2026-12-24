@@ -23,7 +23,7 @@ The 7.3 kernel is in stable beta. The stable kernel is
 
 | File | What it is |
 |---|---|
-| `Image` | The kernel, with KernelSU-Next built in |
+| `Image` | The kernel, without root |
 | `dtb/` | The SoC device tree, the same one the 6.18 prebuilt ships |
 | `dtbo.img` | redwood's own hardware description, laid over the SoC one |
 | `vendor_ramdisk/` | Every kernel module, plus `modules.load`, the order they load in |
