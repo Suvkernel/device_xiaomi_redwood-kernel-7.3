@@ -10,7 +10,10 @@ carried over from the 6.18 kernel. It is built from the `main` branch of
 [redwood-7.3-kernel](https://github.com/Suvkernel/redwood-7.3-kernel), with
 the vendor modules from
 [redwood-7.3-modules](https://github.com/Suvkernel/redwood-7.3-modules).
-`build-info.txt` says exactly which build this is. What works is tracked in
+`build-info.txt` says exactly which build this is.
+
+Two branches: `main` has KernelSU-Next built in (the `ksu` build), and
+`noroot` is the same kernel without root. What works is tracked in
 [redwood-7.3-devicetrees](https://github.com/Suvkernel/redwood-7.3-devicetrees#status).
 
 The 7.3 kernel is in stable beta. The stable kernel is

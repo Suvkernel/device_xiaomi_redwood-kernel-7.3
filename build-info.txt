@@ -1,8 +1,9 @@
 release=7.3.6-android18-Suvkernel
-suvkernel=4.9
-build=91
-version=Linux version 7.3.6-android18-Suvkernel (build-user@build-host) (Android (15682573, +pgo, +bolt, +lto, +mlgo, based on r596125) clang version 22.0.2 (https://android.googlesource.com/toolchain/llvm-project de03d430485c884861198b25459851f429cbdbad), LLD 22.0.2 (/mnt/disks/build-disk/src/googleplex-android/llvm-r596125-release/out/llvm-project/llvm de03d430485c884861198b25459851f429cbdbad)) #91 SMP PREEMPT 
+suvkernel=5.0
+build=93
+root=ksu
+version=Linux version 7.3.6-android18-Suvkernel (build-user@build-host) (Android (15682573, +pgo, +bolt, +lto, +mlgo, based on r596125) clang version 22.0.2 (https://android.googlesource.com/toolchain/llvm-project de03d430485c884861198b25459851f429cbdbad), LLD 22.0.2 (/mnt/disks/build-disk/src/googleplex-android/llvm-r596125-release/out/llvm-project/llvm de03d430485c884861198b25459851f429cbdbad)) #93 SMP PREEMPT 
 modules=283
-kernel_commit=b0bb4bc47c1f9
+kernel_commit=eacb1144169ce
 modules_commit=02c4e04
-zip_sha256=365b77f684d8676a71909195bc1ec5586b39af0f7f554eb960e88bd8adf2d77d
+zip_sha256=d997a47e379105fb34b04f6c60dd50cdbc5516e212d3e74fed598351463d2a0c
