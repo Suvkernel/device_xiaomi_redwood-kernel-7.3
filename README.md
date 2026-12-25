@@ -7,17 +7,17 @@ compiled: the ROM build just copies these files in.
 The kernel is Android Common Kernel `android18-7.3` with `android18-7.3-lts`
 merged in (`7.3.6-android18-Suvkernel`), with Qualcomm's lahaina platform
 carried over from the 6.18 kernel. It is built from the `main` branch of
-[redwood-7.3-kernel](https://github.com/Suvkernel/redwood-7.3-kernel), with
+[redwood-7.3-kernel](https://github.com/xiaomi-sm7325-devs/redwood-7.3-kernel), with
 the vendor modules from
-[redwood-7.3-modules](https://github.com/Suvkernel/redwood-7.3-modules).
+[redwood-7.3-modules](https://github.com/xiaomi-sm7325-devs/redwood-7.3-modules).
 `build-info.txt` says exactly which build this is.
 
 Two branches: `main` has KernelSU-Next built in (the `ksu` build), and
 `noroot` is the same kernel without root. What works is tracked in
-[redwood-7.3-devicetrees](https://github.com/Suvkernel/redwood-7.3-devicetrees#status).
+[redwood-7.3-devicetrees](https://github.com/xiaomi-sm7325-devs/redwood-7.3-devicetrees#status).
 
 The 7.3 kernel is in stable beta. The stable kernel is
-[device_xiaomi_redwood-kernel-6.18](https://github.com/Suvkernel/device_xiaomi_redwood-kernel-6.18).
+[device_xiaomi_redwood-kernel-6.18](https://github.com/xiaomi-sm7325-devs/device_xiaomi_redwood-kernel-6.18).
 
 ## What's inside
 
