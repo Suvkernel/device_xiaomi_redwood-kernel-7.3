@@ -4,8 +4,8 @@ A ready-to-use **Linux 7.3** kernel for the **Redmi Note 12 Pro 5G / POCO
 X5 Pro 5G** (`redwood`, SM7325), for building a ROM. Nothing here has to be
 compiled: the ROM build just copies these files in.
 
-The kernel is Android Common Kernel `android18-7.3` with `android18-7.3-lts`
-merged in (`7.3.6-android18-Suvkernel`), with Qualcomm's lahaina platform
+The kernel is Android Common Kernel `android18-7.3` with `android18-7.3-lts` and
+Linux stable 7.3.11 merged in (`7.3.11-android18-Suvkernel`), with Qualcomm's lahaina platform
 carried over from the 6.18 kernel. It is built from the `main` branch of
 [redwood-7.3-kernel](https://github.com/xiaomi-sm7325-devs/redwood-7.3-kernel), with
 the vendor modules from
