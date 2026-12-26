@@ -12,7 +12,7 @@ the vendor modules from
 [redwood-7.3-modules](https://github.com/xiaomi-sm7325-devs/redwood-7.3-modules).
 `build-info.txt` says exactly which build this is.
 
-Two branches: `main` has KernelSU-Next built in (the `ksu` build), and
+Two branches: `main` has KowSU built in (the `ksu` build), and
 `noroot` is the same kernel without root. What works is tracked in
 [redwood-7.3-devicetrees](https://github.com/xiaomi-sm7325-devs/redwood-7.3-devicetrees#status).
 
@@ -27,7 +27,7 @@ The 7.3 kernel is in stable beta. The stable kernel is
 | `dtb/` | The SoC device tree, the same one the 6.18 prebuilt ships |
 | `dtbo.img` | redwood's own hardware description, laid over the SoC one |
 | `vendor_ramdisk/` | Every kernel module, plus `modules.load`, the order they load in |
-| `kernel-headers/` | The 5.4 kernel headers. On purpose: the phone's vendor userspace was built against them |
+| `kernel-headers/` | The 5.4 kernel headers. On purpose: the phone's vendor userspace was built against them. `display/` comes from the 7.3 display driver instead, for the sm8450 display HAL |
 | `build-info.txt` | Kernel version, build number, commits and module count |
 
 ## How to use it
